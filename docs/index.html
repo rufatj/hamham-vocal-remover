@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI Vocal Remover in your browser | Hamham</title>
+<meta name="description" content="Free AI vocal remover and stem splitter. Separate vocals from music and download MP3 or WAV. Runs in your browser with no sign up and no upload. Vokal ayıran sayt.">
+<meta property="og:title" content="Hamham: free AI vocal remover"><meta property="og:description" content="Split any song into vocals and music right in your browser. No upload and no sign up."><meta property="og:image" content="https://rufatj.github.io/hamham-vocal-remover/preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='34' r='27' fill='%233e78e6' stroke='%2323264f' stroke-width='4'/%3E%3Ccircle cx='23' cy='24' r='7' fill='%23fff'/%3E%3Ccircle cx='41' cy='24' r='7' fill='%23fff'/%3E%3Ccircle cx='24' cy='25' r='3' fill='%2323264f'/%3E%3Ccircle cx='40' cy='25' r='3' fill='%2323264f'/%3E%3Cellipse cx='32' cy='43' rx='16' ry='9' fill='%2323264f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css"></head><body>
+<script>if(location.protocol==='file:')document.write('<p class="fayl">Do not open this page directly. Double click START.bat in the main folder. / START.bat faylına iki dəfə kliklə.</p>')</script>
+<main><button id="dil" type="button">Azərbaycanca</button>
+<section class="sehne" id="sehne">
+  <div class="yazi"><h1 data-t="bas1">Feed me a song</h1><p data-t="alt1">I split it into vocals and music. Your file never leaves your device.</p></div>
+
+  <figure class="dost sol" id="dVokal"><svg viewBox="0 0 200 250" aria-hidden="true">
+    <g class="ox"><path d="M72 128h56l-13 92a15 15 0 0 1-30 0z" class="p2"/><path d="M62 118h76v18H62z" class="w" /><circle cx="100" cy="72" r="56" class="p1"/>
+    <path d="M58 45c12-14 26-21 42-21" class="ish"/><circle cx="82" cy="64" r="6" class="k"/><circle cx="120" cy="64" r="6" class="k"/><ellipse cx="101" cy="92" rx="13" ry="15" class="k"/><path d="M92 101c5-6 14-6 18 0-3 7-14 8-18 0z" class="dil"/><circle cx="66" cy="82" r="7" class="yanaq"/><circle cx="136" cy="82" r="7" class="yanaq"/></g></svg><figcaption data-t="vokal">Vocals</figcaption></figure>
+
+  <div class="bedheybet" id="bed" data-hal="ac">
+    <svg viewBox="0 0 600 520" aria-hidden="true">
+      <defs><path id="gov" d="M300 62c118 0 196 82 222 206 26 128-52 210-222 210S52 396 78 268C104 144 182 62 300 62z"/><clipPath id="gk"><use href="#gov"/></clipPath></defs>
+      <path d="M190 462c-40 0-58 20-54 38h112c4-20-14-38-58-38zM410 462c40 0 58 20 54 38H352c-4-20 14-38 58-38z" class="b2"/>
+      <path d="M150 128C120 92 112 52 128 22c36 8 64 34 78 70zM450 128c30-36 38-76 22-106-36 8-64 34-78 70z" class="p3"/>
+      <g class="govde"><use href="#gov" class="b1"/>
+        <g clip-path="url(#gk)"><rect id="dolu" x="40" y="490" width="520" height="450" class="b2n"/><path d="M118 210c18-52 48-88 92-108" class="ish"/></g>
+        <use href="#gov" class="xett"/></g>
+      <g class="gozler"><circle cx="232" cy="150" r="47" class="w"/><circle cx="368" cy="150" r="47" class="w"/><g id="bebek"><circle cx="236" cy="156" r="21" class="k"/><circle cx="364" cy="156" r="21" class="k"/><circle cx="243" cy="148" r="7" class="wn"/><circle cx="371" cy="148" r="7" class="wn"/></g></g>
+      <circle cx="116" cy="246" r="20" class="yanaq"/><circle cx="484" cy="246" r="20" class="yanaq"/>
+      <g class="agiz"><path d="M118 292c0-56 82-82 182-82s182 26 182 82c0 76-82 134-182 134s-182-58-182-134z" class="k"/><path d="M196 394c26-28 62-40 104-40s78 12 104 40c-28 21-63 32-104 32s-76-11-104-32z" class="dil"/><path d="M196 224l12 34c4 9 16 9 20 0l10-40zM362 218l10 40c4 9 16 9 20 0l12-34z" class="w"/></g>
+    </svg>
+    <button id="sec" type="button"><b data-t="sec">Choose file</b><span data-t="bura">or drop it here</span></button>
+    <div class="faiz" id="faiz" role="status" aria-live="polite"><b></b><span></span></div>
+    <input id="fayl" type="file" accept="audio/*,video/*,.opus,.m4a,.flac" multiple hidden>
+  </div>
+
+  <figure class="dost sag" id="dMusiqi"><svg viewBox="0 0 200 250" aria-hidden="true">
+    <g class="ox"><path d="M40 62L12 20M160 62l28-42" class="cub"/><circle cx="12" cy="18" r="9" class="w"/><circle cx="188" cy="18" r="9" class="w"/><path d="M26 92v104c0 22 33 38 74 38s74-16 74-38V92z" class="s1"/><path d="M26 188c0 22 33 36 74 36s74-14 74-36v14c0 20-33 34-74 34s-74-14-74-34z" class="s2"/><ellipse cx="100" cy="92" rx="74" ry="30" class="w"/><circle cx="76" cy="150" r="6" class="k"/><circle cx="126" cy="150" r="6" class="k"/><path d="M84 168c8 12 26 12 34 0z" class="k"/><circle cx="58" cy="168" r="7" class="yanaq"/><circle cx="144" cy="168" r="7" class="yanaq"/></g></svg><figcaption data-t="musiqi">Music</figcaption></figure>
+</section>
+
+<section class="alt">
+  <div class="idare">
+    <fieldset id="rejim"><legend class="gizli" data-t="rejim">Separation mode</legend>
+      <label><input type="radio" name="r" value="s" checked><span data-t="suret">Fast</span></label><label><input type="radio" name="r" value="d"><span data-t="deqiq">Precise</span></label></fieldset>
+    <p id="izah"></p><button id="dayan" type="button" hidden data-t="dayandir">Cancel</button>
+  </div>
+  <p id="xeta" role="alert" hidden></p>
+  <ol id="netice"></ol>
+  <footer><span data-t="model">Separation model: Kim Vocal 2 by Kimberley Jensen from the Ultimate Vocal Remover community</span></footer>
+</section>
+</main><script type="module" src="app.js"></script></body></html>
